@@ -1,0 +1,705 @@
+<mjml lang="en">
+<mj-head>
+    <mj-title>Transactional Email</mj-title>
+</mj-head>
+    <mj-body background-color="grey">
+        <mj-wrapper padding="0" background-color="#ffffff">
+            <mj-section padding="0"> <!--Image Header-->
+                <mj-column>
+                    <mj-image
+                        alt="Playstation Header"
+                        src="https://i.postimg.cc/9F7hzytp/Playstation-logo-New.png"
+                        href="#"
+                        padding-bottom="0"
+                        padding-top="0"
+                        padding="0"
+                     />
+
+                </mj-column>
+            </mj-section>
+            <mj-section> <!--Subscription Confirmation -->
+                <mj-column>
+                  <mj-text
+                        font-family="Arial"
+                        font-size="30px"
+                        font-weight="100"
+                        padding-bottom="39px"
+                        color="#505050"
+                        align="center"
+                    >
+                  Subscription Confirmation and Receipt 
+                    
+                </mj-text>
+                <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="15px"
+                        color="#505050"
+                        align="left"
+                    >Dear Mike,</mj-text>
+                     <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="15px"
+                        color="#505050"
+                        align="left"
+                    >Thank you for enrolling in a PlayStation® subscription service.</mj-text>
+                    <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="12px"
+                        color="#505050"
+                        align="left"
+                        line-height="1.5"
+                    >Your receipt and important subscription terms, including applicable cancellation policy, are stated below. Please read these terms and retain this email for your records.</mj-text>
+                    <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="35px"
+                        color="#505050"
+                        align="left"
+                        line-height="1.5"
+                    >Your subscription will automatically renew unless and until you cancel.</mj-text>
+                
+                     <mj-image
+                        alt="Playstation Header"
+                        src="assets/grey-line-one.png"
+                        href="#"
+                        padding-bottom="0"
+                        padding-top="0"
+                        padding="0"
+                     />
+                </mj-column>
+            </mj-section>
+            <mj-section padding-top="0" padding-bottom="50px"> <!-- Order Number & Purchase Date -->
+                <mj-column padding-top="13px">
+                    <mj-text
+                        font-family="Arial"
+                        font-size="22px"
+                        padding-bottom="2px"
+                        color="#505050"
+                    >Order Number:</mj-text>
+
+                    <mj-text
+                        font-family="Arial"
+                        font-size="22px"
+                        color="#505050"
+                    >198238810056</mj-text>
+                </mj-column>
+                <mj-column background-color="lightgrey" padding-top="12px" padding-bottom="25px">
+                     <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="1px"
+                        color="#505050"
+                        align="right"
+                    >Name: Mike Anderson</mj-text>
+                     <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="1px"
+                        color="#505050"
+                        align="right"
+                    >Online ID: TheReliableGamer21</mj-text>
+                     <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="1px"
+                        color="#505050"
+                    >Date Purchased: 05/07/2026 10:40 AM PT</mj-text>
+                </mj-column>
+            </mj-section>
+            <mj-section background-color="black"> <!-- Details & Price -->
+               <mj-column>
+                    <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="1px"
+                        color="#ffffff"
+                    >Details</mj-text>
+               </mj-column>
+               <mj-column>
+                    <mj-text
+                        font-family="Arial"
+                        font-size="13px"
+                        padding-bottom="1px"
+                        color="#ffffff"
+                        align="right"
+                    >Price</mj-text>
+               </mj-column>
+            </mj-section>
+            <mj-section> <!-- Playstation Plus Purchase -->
+                <mj-group>
+                    <mj-column width="70%">
+                        <mj-text
+                            font-family="Arial"
+                            font-size="13px"
+                            font-weight="bold"
+                            color="#505050"
+                            padding-bottom="1px"
+                        >
+                            PlayStation®Plus 1-Month Membership (1 Month Package)
+                        </mj-text>
+                        <mj-text
+                            font-family="Arial"
+                            font-size="13px"
+                            font-weight="bold"
+                            color="#505050"
+                            padding-bottom="1px"
+                        >
+                            Recurring Subscription Fee: $9.99 will be charged on
+                        </mj-text>
+                        <mj-text
+                            font-family="Arial"
+                            font-size="13px"
+                            color="#505050"
+                            padding-bottom="0px"
+                        >
+                            06/07/2026 10:40 AM PT
+                        </mj-text>
+                    </mj-column>
+                    <mj-column width="30%">
+                        <mj-text
+                            font-family="Arial"
+                            font-size="13px"
+                            padding-bottom="1px"
+                            align="right"
+                        >
+                            $9.99
+                        </mj-text>
+                        
+                    </mj-column>
+                </mj-group>
+            </mj-section>
+            <mj-section padding="0"> <!-- Divider -->
+                <mj-column>
+                    <mj-image
+                        alt="grey-line"
+                        src="assets/grey-line-one.png"
+                        href="#"
+                        padding-bottom="0"
+                        padding-top="0"
+                        padding="0"
+                     />
+                </mj-column>
+
+            </mj-section>
+            
+            <mj-section padding="0 15px 0 15px">
+  
+  <!-- LEFT SIDE -->
+  <mj-column width="50%" vertical-align="top">
+    
+    <mj-text
+      align="left"
+      font-family="Helvetica Neue, Arial, sans-serif"
+      font-size="16px"
+      font-weight="400"
+      color="#555555"
+      padding="0 0 10px 0"
+      padding-top="60px"
+      line-height="1.4"
+    >
+      Current Wallet Amount*: $0.00
+    </mj-text>
+
+    <mj-text
+      align="left"
+      font-family="Helvetica Neue, Arial, sans-serif"
+      font-size="11px"
+      font-weight="400"
+      color="#555555"
+      line-height="1.5"
+      padding="0"
+    >
+      *This wallet amount is current as of the date and time of this
+      <span style="background-color:#ffe39a;">transaction</span>.
+    </mj-text>
+
+  </mj-column>
+
+
+  <!-- RIGHT SIDE -->
+  <mj-column width="50%" vertical-align="top">
+
+    <mj-text
+      align="right"
+      font-family="Helvetica Neue, Arial, sans-serif"
+      font-size="14px"
+      font-weight="400"
+      color="#555555"
+      line-height="1.4"
+      padding="0"
+    >
+      Subtotal: $9.99<br />
+      Tax: $0.89
+    </mj-text>
+
+    <mj-text
+      align="right"
+      font-family="Helvetica Neue, Arial, sans-serif"
+      font-size="20px"
+      font-weight="400"
+      color="#555555"
+      line-height="1.2"
+      padding="10px 0 50px 0"
+    >
+      Total: $10.88
+    </mj-text>
+
+    <mj-text
+      align="right"
+      font-family="Helvetica Neue, Arial, sans-serif"
+      font-size="14px"
+      font-weight="700"
+      color="#555555"
+      line-height="1.3"
+      padding="0 0 4px 0"
+    >
+      Fund Sources Used (Total)
+    </mj-text>
+
+    <mj-text
+      align="right"
+      font-family="Helvetica Neue, Arial, sans-serif"
+      font-size="14px"
+      font-weight="400"
+      color="#555555"
+      line-height="1.4"
+      padding="0"
+    >
+      PlayStation Wallet Funds: $0.01<br />
+      VISA 4207********0436: $10.87
+    </mj-text>
+
+  </mj-column>
+
+</mj-section>
+            <mj-section> <!-- Sony Reward-->
+                <mj-column>
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="17px"
+                        align="center"
+                       >
+                        <a href="https://www.rewards.sony.com/" style="text-decoration: underline;">
+                            Join Sony Rewards with your PSN ID and get rewarded!
+                        </a>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+            <mj-section padding="0">
+                <mj-column>
+                    <mj-image
+                        alt="grey-line"
+                        src="assets/grey-line-one.png"
+                        href="#"
+                        padding-bottom="0"
+                        padding-top="0"
+                        padding="0"
+                     />
+                </mj-column>
+            </mj-section>
+            <mj-section > <!-- Terms & Services-->
+                <mj-column>
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="17px"
+                        color="#505050"
+                        align="left"
+                        padding-bottom="0"
+                        padding-top="0"
+                       >
+                        <h5>Subscription Service</h5>
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        padding-bottom="0"
+                        text-decoration="underline"
+                       >
+                        Terms Applicable to Subscription Free Trials
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        line-height="1.5"
+                        
+                       >
+                        <p>At the end of your free trial, a paid monthly subscription will begin automatically and a subscription fee and applicable tax will be deducted from your wallet each month until you cancel. If your wallet has insufficient funds, your default payment method will be charged. To avoid being charged, you must cancel before the free trial ends. To cancel, follow the instructions under “How to Cancel a Subscription” below. The price of your subscription service may change.
+                        </p>
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        padding-bottom="0"
+                        text-decoration="underline"
+                       >
+                        Terms Applicable to All Paid Subscriptions, except Special Promotion Subscriptions
+
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        line-height="1.5"
+                        
+                       >
+                        <p>Your paid subscription will renew automatically for a subsequent term of equal length until you cancel, and a subscription fee and applicable tax will be deducted from your wallet (or for Vue subscriptions, from your Amazon Pay account, if applicable) at the start of each renewal term. If your wallet has insufficient funds, your account’s default payment method will be charged. To cancel, follow the instructions under “How to Cancel a Subscription” below. The price of your subscription service may change.
+
+                        </p>
+                    </mj-text>
+
+                         <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        padding-bottom="0"
+                        text-decoration="underline"
+                       >
+                        Terms Applicable to Limited-Time Promotion Subscriptions
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        padding-bottom="0"
+                        line-height="1.5"
+                        
+                       >
+                        <p>Unless you cancel during the promotional period, your subscription will renew automatically as a monthly subscription and the regular subscription fee and applicable tax will be deducted from your wallet each month until you cancel. If your wallet has insufficient funds, your account’s default payment method will be charged. To cancel, follow the instructions under “How to Cancel a Subscription” below. The price of your subscription service may change.
+                        </p>
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        padding-bottom="0"
+                        line-height="1.5"
+                        
+                       >
+                        <p>*The subscription fee shown may reflect a PS Plus member discount. A PS Plus member discount will apply to a subscription fee charge only if, at the time of the charge, you’re a current PS Plus member and the discount is in effect. If you’re not a current PS Plus member or no discount is in effect at the time of a renewal charge, you’ll be charged the then-applicable regular subscription fee.
+                        </p>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+            <mj-section padding-top="0" background-color="lightgrey">
+                <mj-column>
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="17px"
+                        color="#505050"
+                        align="left"
+                        padding-bottom="0"
+                        padding-top="0"
+                       >
+                        <h5>How to Cancel a Subscription</h5>
+                    </mj-text>
+
+                     <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="14px"
+                        color="#505050"
+                        align="left"
+                        padding-top="10px"
+                        padding-bottom="0"
+                        >
+                        Cancelling from a PS4™ system:
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="17px"
+                        line-height="1.5"
+                        >
+                        Sign in to PlayStation®Network then go to [Settings] > [Account Management] > [Account Information] > [PlayStation Subscriptions]. After selecting the subscription you want to cancel, select [Cancel Automatic Renewal].
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="14px"
+                        color="#505050"
+                        align="left"
+                        padding-top="10px"
+                        padding-bottom="0"
+                        >
+                        Cancelling from a PlayStation®3 system, a PSP® (PlayStation®Portable) system, or a PlayStation®Vita system:
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="17px"
+                        line-height="1.5"
+                        >
+                        Sign in to PlayStation®Network, and then go to [PlayStation®Network] > [Account Management] > [Transaction Management] > [Services List]. After selecting the subscription you want to cancel, select [Cancel Automatic Renewal].
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="14px"
+                        color="#505050"
+                        align="left"
+                        padding-top="10px"
+                        padding-bottom="0"
+                        >
+                        Cancelling from a PC:
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="5px"
+                        line-height="1.5"
+                        >
+                        Click on the following link, sign in to PlayStation®Network, and then go to the Media section. After selecting the subscription you want to cancel, cancel the automatic subscription renewal.
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="0"
+                        padding-bottom="7px"
+                       >
+                       <a href="https://www.rewards.sony.com/" style=" text-decoration: underline;">
+                            Terms Applicable to Limited-Time Promotion Subscriptions
+                        </a>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+            <mj-section padding-top="20px" >
+                <mj-column>
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="17px"
+                        color="#505050"
+                        align="left"
+                        padding-bottom="0"
+                        padding-top="0"
+                       >
+                        <h5>Automatic Funding of Wallet</h5>
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="3px"
+                        padding-bottom="5px"
+                        line-height="1.5"
+                        >
+                        When you enroll in a subscription free trial or a paid subscription, the automatic wallet funding setting in your PSN account is turned ON to fund all purchases using the default payment method associated with your account. This means that if your wallet does not have enough funds to cover any subscription charge, the system will charge the default payment method associated with your account, if any.
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="15px"
+                        padding-bottom="5px"
+                        line-height="1.5"
+                        >
+                        For further details on subscriptions, free trials, and automatic funding, refer to the “SUBSCRIPTIONS AND FREE TRIALS” section of the <a href="https://www.playstation.com/en-us/legal/psn-terms-of-service/" style=" text-decoration: underline;">PlayStation Network Terms of Service and User Agreement.</a>
+                    </mj-text>  
+                </mj-column>
+            </mj-section>
+            <mj-section padding-top="20px" background-color="lightgrey">
+                <mj-column width="101%">
+                     <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="14px"
+                        color="#505050"
+                        align="left"
+                        padding-top="10px"
+                        padding-bottom="0"
+                        >
+                        Setting "Automatic Funding" from a PlayStation®3 system, a PSP® (PlayStation®Portable) system, or a PlayStation®Vita system:
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="17px"
+                        line-height="1.5"
+                        >
+                        Sign in to PlayStation®Network, and then go to [PlayStation®Network] > [Account Management] > [Transaction Management] > [Automatic Funding].
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="600"
+                        font-size="14px"
+                        color="#505050"
+                        align="left"
+                        padding-top="10px"
+                        padding-bottom="0"
+                        >
+                        Setting from a PC:
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="10px"
+                        line-height="1.5"
+                        >
+                        Click on the following link, sign in to PlayStation®Network, and then select [Account] > [Wallet].
+                        <a href="https://www.playstation.com/en-us/legal/psn-terms-of-service/" style=" text-decoration: underline;">https://account.sonyentertainmentnetwork.com</a>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+            <mj-section padding-top="10px" padding-bottom="5px">
+                <mj-column>
+                    <mj-image
+                        alt="grey-line"
+                        src="assets/grey-line-one.png"
+                        href="#"
+                        padding-bottom="0"
+                        padding-top="0"
+                        padding="0"
+                     />
+                </mj-column>
+            </mj-section>
+            <mj-section padding-top="0">
+                <mj-column>
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="15px"
+                        line-height="1.5"
+                        >
+                        This e-mail message has been delivered from a send-only address. Please do not reply to this message. For more information about your account, please visit the links below.
+                    </mj-text> 
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="15px"
+                        line-height="1.5"
+                        >
+                        Support: </br> <a href="https://www.playstation.com/en-us/corporate/about-us/" style=" text-decoration: underline;">https://www.playstation.com/corporate/contactus/ </a>
+                    </mj-text>
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="15px"
+                        line-height="1.5"
+                        >
+                        Terms of Services and User Agreement: </br> <a href="" style=" text-decoration: underline;">https://www.playstation.com/network/legal/terms-of-service/</a>
+                    </mj-text>   
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="15px"
+                        line-height="1.5"
+                        >
+                        Privacy Policy: </br> <a href="" style=" text-decoration: underline;">https://www.playstation.com/network/legal/privacy-policy/</a>
+                    </mj-text> 
+
+                    <mj-text 
+                        font-family="Arial" 
+                        font-weight="100"
+                        font-size="13px"
+                        color="#505050"
+                        align="left"
+                        padding-top="5px"
+                        padding-bottom="5px"
+                        line-height="1.5"
+                        >
+                        <img src="assets/ps-icon.png" 
+                            alt="PlayStation Logo" 
+                            width="18"
+                            height="18" 
+                            style="vertical-align:middle; margin-right:4px;" />
+                        and "PlayStation" are registered trademarks or trademarks of Sony Interactive Entertainment Inc. © 2026
+                         Sony Interactive Entertainment LLC.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+        </mj-wrapper>
+    </mj-body>
+</mjml>
